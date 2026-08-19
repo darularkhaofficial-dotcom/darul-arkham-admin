@@ -1,0 +1,35 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 12px;
+
+  background: var(--color-primary);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-weight: 700;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+}
+
+.text h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.text small {
+  color: var(--color-text-secondary);
+}

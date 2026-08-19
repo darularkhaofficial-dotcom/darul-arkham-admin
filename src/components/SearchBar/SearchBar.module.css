@@ -1,0 +1,38 @@
+.search {
+  height: 46px;
+  width: 320px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 16px;
+
+  border-radius: 12px;
+
+  background:
+    var(--color-surface);
+
+  border:
+    1px solid var(--color-border);
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  color: var(--color-text);
+}
+
+.search svg {
+  color:
+    var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .search {
+    display: none;
+  }
+}

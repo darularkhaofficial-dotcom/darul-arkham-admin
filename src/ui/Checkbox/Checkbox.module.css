@@ -1,0 +1,14 @@
+.label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.label input {
+  width: 16px;
+  height: 16px;
+}

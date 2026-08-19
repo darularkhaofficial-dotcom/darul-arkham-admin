@@ -1,0 +1,173 @@
+.header {
+  position: sticky;
+  top: 0;
+
+  height: var(--header-height);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 24px;
+
+  background:
+    color-mix(
+      in srgb,
+      var(--color-surface) 92%,
+      transparent
+    );
+
+  backdrop-filter: blur(18px);
+
+  border-bottom:
+    1px solid
+    var(--color-border);
+
+  z-index: 100;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  min-width: 0;
+}
+
+.center {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 0 24px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  flex-shrink: 0;
+}
+
+/* ======================
+   Title
+====================== */
+
+.title {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+.title h2 {
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color:
+    var(--color-text);
+
+  white-space: nowrap;
+}
+
+.title span {
+  font-size: 13px;
+
+  color:
+    var(--color-text-secondary);
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ======================
+   Buttons
+====================== */
+
+.mobileMenu,
+.collapseButton {
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 12px;
+
+  background:
+    var(--color-surface-hover);
+
+  color:
+    var(--color-text);
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  transition:
+    background .2s ease,
+    color .2s ease,
+    transform .2s ease;
+}
+
+.mobileMenu:hover,
+.collapseButton:hover {
+  background:
+    var(--color-primary);
+
+  color: #fff;
+
+  transform:
+    translateY(-1px);
+}
+
+.mobileMenu {
+  display: none;
+}
+
+/* ======================
+   Tablet
+====================== */
+
+@media (max-width: 1200px) {
+  .center {
+    padding: 0 16px;
+  }
+}
+
+/* ======================
+   Mobile
+====================== */
+
+@media (max-width: 992px) {
+  .header {
+    padding: 0 16px;
+  }
+
+  .mobileMenu {
+    display: flex;
+  }
+
+  .collapseButton {
+    display: none;
+  }
+
+  .center {
+    display: none;
+  }
+
+  .title h2 {
+    font-size: 18px;
+  }
+
+  .title span {
+    font-size: 12px;
+  }
+}

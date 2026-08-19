@@ -1,0 +1,202 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: var(--sidebar-width);
+  height: 100vh;
+
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    width .25s ease,
+    transform .25s ease;
+
+  z-index: 1000;
+}
+
+.collapsed {
+  width: var(--sidebar-collapsed);
+}
+
+/* Logo */
+
+.logo {
+  height: var(--header-height);
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 20px;
+
+  border-bottom:
+    1px solid
+    var(--color-border);
+
+  flex-shrink: 0;
+}
+
+/* Navigation */
+
+.navigation {
+  flex: 1;
+
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 18px 12px;
+}
+
+.navigation::-webkit-scrollbar {
+  width: 6px;
+}
+
+.navigation::-webkit-scrollbar-thumb {
+  background:
+    var(--color-border);
+
+  border-radius: 999px;
+}
+
+/* Section */
+
+.sectionTitle {
+  margin: 18px 12px 8px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: .08em;
+
+  color:
+    var(--color-text-secondary);
+}
+
+/* Items */
+
+.item,
+.logoutButton {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 0 14px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: transparent;
+
+  color:
+    var(--color-text-secondary);
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition:
+    background .2s ease,
+    color .2s ease;
+}
+
+.item:hover,
+.logoutButton:hover {
+  background:
+    var(--color-surface-hover);
+
+  color:
+    var(--color-text);
+}
+
+.active {
+  background:
+    var(--color-primary);
+
+  color: #fff;
+}
+
+.logoutButton:hover {
+  background:
+    rgba(220, 38, 38, .12);
+
+  color: #ef4444;
+}
+
+/* Icon */
+
+.icon {
+  width: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+/* Label */
+
+.label {
+  flex: 1;
+
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Footer */
+
+.footer {
+  padding: 18px;
+
+  border-top:
+    1px solid
+    var(--color-border);
+
+  flex-shrink: 0;
+}
+
+.footer strong {
+  display: block;
+
+  color:
+    var(--color-text);
+
+  font-size: 14px;
+}
+
+.footer small {
+  color:
+    var(--color-text-secondary);
+
+  font-size: 12px;
+
+  text-transform: capitalize;
+}
+
+/* Mobile */
+
+@media (max-width: 992px) {
+  .sidebar {
+    transform:
+      translateX(-100%);
+  }
+
+  .mobileOpen {
+    transform:
+      translateX(0);
+  }
+}

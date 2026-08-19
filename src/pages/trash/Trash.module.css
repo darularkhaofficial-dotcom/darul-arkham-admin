@@ -1,0 +1,36 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.emptyState {
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-secondary, #64748b);
+}
+
+.type {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.subject {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+}
+
+.lesson {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #059669;
+}
+
+.media {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+}

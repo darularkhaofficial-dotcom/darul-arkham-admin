@@ -1,0 +1,47 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 90px;
+  height: 32px;
+
+  padding: 0 14px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+.active {
+  background: rgba(34,197,94,.12);
+  color: #22c55e;
+}
+
+.inactive {
+  background: rgba(234,179,8,.12);
+  color: #eab308;
+}
+
+.suspended {
+  background: rgba(239,68,68,.12);
+  color: #ef4444;
+}
+
+.disabled {
+  background: rgba(107,114,128,.12);
+  color: #9ca3af;
+}
+
+.draft {
+  background: rgba(59,130,246,.12);
+  color: #3b82f6;
+}
+
+.deleted {
+  background: rgba(239,68,68,.12);
+  color: #ef4444;
+}

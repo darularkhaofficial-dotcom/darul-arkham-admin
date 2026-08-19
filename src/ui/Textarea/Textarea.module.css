@@ -1,0 +1,52 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.textarea {
+  width: 100%;
+  min-height: 120px;
+
+  padding: 14px 16px;
+
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  font-size: 15px;
+  line-height: 1.6;
+
+  resize: vertical;
+
+  transition:
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.textarea:focus {
+  outline: none;
+
+  border-color: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(22, 163, 74, 0.15);
+}
+
+.error {
+  border-color: #ef4444;
+}
+
+.errorText {
+  font-size: 13px;
+  color: #ef4444;
+}

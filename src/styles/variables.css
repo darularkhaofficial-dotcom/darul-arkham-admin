@@ -1,0 +1,71 @@
+:root {
+  /* Brand */
+  --color-primary: #16a34a;
+  --color-primary-hover: #15803d;
+
+  /* Backgrounds */
+  --color-background: #0f172a;
+  --color-surface: #111827;
+  --color-surface-hover: #1f2937;
+
+  /* Borders */
+  --color-border: #273449;
+
+  /* Text */
+  --color-text: #f8fafc;
+  --color-text-secondary: #94a3b8;
+
+  /* Status */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Shadows */
+  --shadow-sm:
+    0 2px 8px rgba(0,0,0,.20);
+
+  --shadow-md:
+    0 8px 30px rgba(0,0,0,.25);
+
+  /* Sidebar */
+  --sidebar-width: 280px;
+  --sidebar-collapsed: 88px;
+
+  /* Header */
+  --header-height: 72px;
+}
+
+/* =========================
+   Light Theme
+========================= */
+
+[data-theme="light"] {
+  /* Brand */
+  --color-primary: #16a34a;
+  --color-primary-hover: #15803d;
+
+  /* Backgrounds */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f1f5f9;
+
+  /* Borders */
+  --color-border: #e2e8f0;
+
+  /* Text */
+  --color-text: #0f172a;
+  --color-text-secondary: #64748b;
+
+  /* Shadows */
+  --shadow-sm:
+    0 2px 8px rgba(0,0,0,.08);
+
+  --shadow-md:
+    0 8px 30px rgba(0,0,0,.12);
+}
